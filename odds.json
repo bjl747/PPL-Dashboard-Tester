@@ -519,10 +519,10 @@
     "over_under": "41.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 14,
+    "away_score": 14
   },
   {
     "id": "60d0c074801985c1062795362a24200e",
@@ -534,10 +534,10 @@
     "over_under": "47.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 13,
+    "away_score": 20
   },
   {
     "id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
@@ -549,10 +549,10 @@
     "over_under": "48.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 12,
+    "away_score": 3
   },
   {
     "id": "e9da808e36e1b7475698a57465ad4519",
@@ -564,10 +564,10 @@
     "over_under": "41.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 23,
+    "away_score": 20
   },
   {
     "id": "81a8fee5b649a3ad5ad59e9528f2f376",
@@ -579,10 +579,10 @@
     "over_under": "48.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 31,
+    "away_score": 17
   },
   {
     "id": "5ea0e3ea5944b0ad5169f21c0787b331",
@@ -594,10 +594,10 @@
     "over_under": "39.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 6,
+    "away_score": 17
   },
   {
     "id": "c64ceba13ede564e8658693e3171e7f9",

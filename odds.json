@@ -54,10 +54,10 @@
     "over_under": "61.5",
     "info": "",
     "league": "NCAAF",
-    "status": "In Progress",
-    "winner": null,
-    "home_score": 7,
-    "away_score": 3
+    "status": "Final",
+    "winner": "Away",
+    "home_score": 35,
+    "away_score": 33
   },
   {
     "id": "784568b1df055bf7eb8780c110d5e910",
@@ -69,10 +69,10 @@
     "over_under": "56.5",
     "info": "",
     "league": "NFL",
-    "status": "In Progress",
-    "winner": null,
-    "home_score": 6,
-    "away_score": 14
+    "status": "Final",
+    "winner": "Home",
+    "home_score": 34,
+    "away_score": 28
   },
   {
     "id": "5931eee49f5f2656a5344e1388a68816",

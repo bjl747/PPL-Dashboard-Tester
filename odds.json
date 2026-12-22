@@ -24,10 +24,10 @@
     "over_under": "36.5",
     "info": "",
     "league": "NFL",
-    "status": "In Progress",
-    "winner": null,
+    "status": "Final",
+    "winner": "Away",
     "home_score": 20,
-    "away_score": 22
+    "away_score": 23
   },
   {
     "id": "ebb4c46adec63fa370e60207b51e0400",

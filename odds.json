@@ -9,10 +9,10 @@
     "over_under": "40.5",
     "info": "",
     "league": "NCAAF",
-    "status": "Scheduled",
-    "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "status": "Final",
+    "winner": "Home",
+    "home_score": 20,
+    "away_score": 14
   },
   {
     "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
@@ -24,10 +24,10 @@
     "over_under": "45.5",
     "info": "",
     "league": "NCAAF",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 10,
+    "away_score": 21
   },
   {
     "id": "81b0c9d71581164c4ad3a7649eb2eb90",

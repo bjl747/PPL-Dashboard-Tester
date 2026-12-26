@@ -24,10 +24,10 @@
     "over_under": "45.5",
     "info": "",
     "league": "NCAAF",
-    "status": "In Progress",
-    "winner": null,
-    "home_score": 10,
-    "away_score": 21
+    "status": "Final",
+    "winner": "Away",
+    "home_score": 17,
+    "away_score": 31
   },
   {
     "id": "81b0c9d71581164c4ad3a7649eb2eb90",
@@ -39,10 +39,10 @@
     "over_under": "46.5",
     "info": "",
     "league": "NCAAF",
-    "status": "Scheduled",
-    "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "status": "Final",
+    "winner": "Away",
+    "home_score": 14,
+    "away_score": 35
   },
   {
     "id": "ca8982dccb6c3ae01525800317287f02",
@@ -54,10 +54,10 @@
     "over_under": "53.5",
     "info": "",
     "league": "NFL",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 16,
+    "away_score": 34
   },
   {
     "id": "68a4f15bd92b2fba6805710e62db9180",
@@ -69,10 +69,10 @@
     "over_under": "42.5",
     "info": "",
     "league": "NCAAF",
-    "status": "Scheduled",
+    "status": "In Progress",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 17,
+    "away_score": 14
   },
   {
     "id": "91cd365f6b05c2b79cfade8a41549b89",

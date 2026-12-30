@@ -9,10 +9,10 @@
     "over_under": "55.5",
     "info": "",
     "league": "NCAAF",
-    "status": "Scheduled",
+    "status": "Halftime",
     "winner": null,
-    "home_score": 0,
-    "away_score": 0
+    "home_score": 20,
+    "away_score": 14
   },
   {
     "id": "3a6f1aa778073678bf480e7ea6a4f2a5",
